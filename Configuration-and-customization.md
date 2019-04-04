@@ -12,7 +12,7 @@ Dimensions:
 * [`.labelInset`](#property-labelinset)
 * [`.screenInset`](#property-screeninset)
 
-Color customization:
+Colors:
 
 * [`.dividerColor`](#property-dividercolor)
 * [`.menuColor`](#property-menucolor)
